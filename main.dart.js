@@ -45423,7 +45423,7 @@ l=q.ax
 if(l==null)l=c
 else{k=a.rx
 l=l.It(k==null?o:k,B.cW,B.aw)}k=t.p
-m=A.cw(A.b([p,B.eg,A.rO(A.ch(c,A.af("v1.0.0",c,c,c,c,l,c,c),B.m,c,c,new A.bK(n,c,c,m,c,c,B.V),c,c,c,B.GN,c,c,c),"Study viewer 1.0.0, reads app exports up to format 7")],k),B.O,B.t,B.ad,0,c,c)
+m=A.cw(A.b([p,B.eg,A.rO(A.ch(c,A.af("v1.0.1",c,c,c,c,l,c,c),B.m,c,c,new A.bK(n,c,c,m,c,c,B.V),c,c,c,B.GN,c,c,c),"Study viewer 1.0.1, reads app exports up to format 7")],k),B.O,B.t,B.ad,0,c,c)
 n=q.Q
 p=n==null
 if(p)l=c

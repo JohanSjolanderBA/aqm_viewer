@@ -35,8 +35,12 @@ if (!window._flutter) {
 }
 _flutter.buildConfig = {"engineRevision":"77e2e94772b6eb43759e34ed1ad7da4674e19cab","builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}],"useLocalCanvasKit":true};
 
-_flutter.loader.load({
-  serviceWorkerSettings: {
-    serviceWorkerVersion: "1878655463" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
-  }
-});
+// The study viewer's bootstrap, inlined into index.html. Each build's script
+// gets a name of its own (the build's hash as a query), so a reload, which
+// always re-checks index.html, never runs an older script the browser kept:
+// GitHub Pages lets browsers keep files for 10 minutes.
+const aqmBuild = "1188225856" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+for (const build of _flutter.buildConfig.builds) {
+  build.mainJsPath = (build.mainJsPath ?? 'main.dart.js') + '?v=' + aqmBuild;
+}
+_flutter.loader.load();
