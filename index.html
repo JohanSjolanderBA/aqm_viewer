@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- The study viewer (lib/viewer/main.dart), the only web build:
+       flutter build web -t lib/viewer/main.dart --no-web-resources-cdn
+       It reads study export ZIPs in the browser; nothing is uploaded. -->
+  <base href="/aqm_viewer/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reads AQM study export ZIPs in the browser and shows the data.">
+  <meta name="robots" content="noindex">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>AQM study data</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #EEF1F5; }
+    @media (prefers-color-scheme: dark) { body { background: #0B1120; } }
+  </style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
